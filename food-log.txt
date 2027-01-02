@@ -1,0 +1,54 @@
+  downloaded us/arizona: 309 MB
+us/arizona: done for phoenix
+  downloaded us/california: 1,343 MB
+us/california: done for la, sf, sandiego
+  downloaded us/colorado: 393 MB
+us/colorado: done for denver
+  downloaded us/connecticut: 218 MB
+us/connecticut: done for nyc
+  downloaded us/district-of-columbia: 21 MB
+us/district-of-columbia: done for dc
+  downloaded us/florida: 666 MB
+us/florida: done for miami, orlando
+  downloaded us/georgia: 360 MB
+us/georgia: done for atlanta
+  downloaded us/illinois: 368 MB
+us/illinois: done for chicago
+  downloaded us/indiana: 206 MB
+us/indiana: done for chicago
+  downloaded us/maryland: 219 MB
+us/maryland: done for dc
+  downloaded us/massachusetts: 313 MB
+us/massachusetts: done for boston
+  downloaded us/nevada: 125 MB
+us/nevada: done for vegas
+  downloaded us/new-jersey: 168 MB
+us/new-jersey: done for nyc, philadelphia
+  downloaded us/new-york: 502 MB
+us/new-york: done for nyc
+  downloaded us/pennsylvania: 353 MB
+us/pennsylvania: done for philadelphia
+  downloaded us/texas: 734 MB
+us/texas: done for houston, dallas, austin
+  downloaded us/virginia: 431 MB
+us/virginia: done for dc
+  downloaded us/washington: 368 MB
+us/washington: done for seattle
+nyc: 22,672 places in 452 tiles
+la: 17,563 places in 616 tiles
+sf: 14,442 places in 427 tiles
+sandiego: 4,765 places in 189 tiles
+chicago: 9,009 places in 320 tiles
+houston: 6,397 places in 446 tiles
+dallas: 9,288 places in 594 tiles
+austin: 3,155 places in 163 tiles
+dc: 6,041 places in 188 tiles
+boston: 4,025 places in 125 tiles
+philadelphia: 3,518 places in 173 tiles
+miami: 3,843 places in 237 tiles
+orlando: 2,693 places in 161 tiles
+atlanta: 4,137 places in 227 tiles
+seattle: 5,148 places in 146 tiles
+phoenix: 5,826 places in 299 tiles
+vegas: 3,249 places in 153 tiles
+denver: 6,477 places in 184 tiles
